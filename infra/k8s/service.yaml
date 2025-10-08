@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: romantic-aarav-44ba578979-srv
+spec:
+  selector:
+    app: romantic-aarav-44ba578979
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
